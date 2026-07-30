@@ -3,7 +3,7 @@
 Design a strip, see it on the real garment in 3D, and know exactly what turns up
 in the box.
 
-Open `kit-builder.html`. One file — no install, no server, no internet. Double-click
+Open `index.html`. One file — no install, no server, no internet. Double-click
 it and it runs.
 
 ![The configurator with the shirt loaded](screenshots/01-default-shirt.png)
@@ -39,7 +39,7 @@ If you sell teamwear — a kit supplier, a club shop, a printer taking club orde
 — this is the same builder pointed at your catalogue: your garments, your
 colours, your designs, on your site or handed to a rep on a laptop at a club
 meeting. Open an issue on this repository, leave your email address, and say what
-you sell and roughly how many products. We come back with what a build would take
+you sell and roughly how many products or send a email 3dreactdev@gmail.com. We come back with what a build would take
 for your range — the section below is the short version of what we would ask for.
 
 ## What we need from you
